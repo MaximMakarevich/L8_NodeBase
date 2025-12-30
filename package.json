@@ -1,0 +1,23 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon env_runner.js",
+    "build": "node env_runner.js",
+    "deploy": "node env_runner.js",
+    "bcrypt-demo": "node npm_demos/bcrypt_demo.js",
+    "os-demo": "node os/index.js",
+    "lab-final": "node use.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "nodemon": "^3.1.11"
+  }
+}
